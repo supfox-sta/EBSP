@@ -1,0 +1,10 @@
+# compiler/ast/Cargo.toml
+[package]
+name = "ebsp-ast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ebsp-diagnostics = { path = "../diagnostics" }
+serde = { version = "1", features = ["derive"] }

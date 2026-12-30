@@ -1,0 +1,14 @@
+# runtime/evaluator/Cargo.toml
+[package]
+name = "ebsp-evaluator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ebsp-ast = { path = "../../compiler/ast" }
+ebsp-diagnostics = { path = "../../compiler/diagnostics" }
+
+[dev-dependencies]
+ebsp-lexer = { path = "../../compiler/lexer" }
+ebsp-parser = { path = "../../compiler/parser" }

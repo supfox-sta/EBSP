@@ -1,0 +1,13 @@
+# sdk/cli/Cargo.toml
+[package]
+name = "ebsp-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ebsp-lexer = { path = "../../compiler/lexer" }
+ebsp-parser = { path = "../../compiler/parser" }
+ebsp-ast = { path = "../../compiler/ast" }
+ebsp-diagnostics = { path = "../../compiler/diagnostics" }
+ebsp-evaluator = { path = "../../runtime/evaluator" }

@@ -1,0 +1,9 @@
+# compiler/diagnostics/Cargo.toml
+[package]
+name = "ebsp-diagnostics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

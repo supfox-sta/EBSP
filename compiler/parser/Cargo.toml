@@ -1,0 +1,14 @@
+# compiler/parser/Cargo.toml
+[package]
+name = "ebsp-parser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ebsp-ast = { path = "../ast" }
+ebsp-diagnostics = { path = "../diagnostics" }
+ebsp-lexer = { path = "../lexer" }
+
+[dev-dependencies]
+serde_json = "1"

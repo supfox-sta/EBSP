@@ -1,0 +1,9 @@
+# compiler/lexer/Cargo.toml
+[package]
+name = "ebsp-lexer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ebsp-diagnostics = { path = "../diagnostics" }
